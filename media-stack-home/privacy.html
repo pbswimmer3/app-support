@@ -5,19 +5,25 @@ a{color:#0a6cc4}code{font-size:.92em}table{border-collapse:collapse;display:bloc
 nav,.quiet,.muted{color:#5b616e;font-size:.9rem}nav{margin-bottom:2rem}@media(prefers-color-scheme:dark){body{color:#eef0f4;background:#0b0c11}nav,.quiet,.muted{color:#a3a9b7}a{color:#6cb6ff}}</style></head><body>
 <nav><a href="support.html">Support</a> &middot; <a href="privacy.html">Privacy</a></nav>
 <h1>Privacy policy: Media Stack Home</h1>
-<p>Last changed 2026-12-21. The same words are in the app under Settings &gt; privacy.</p>
+<p>Last changed 2026-12-23. The same words are in the app under Settings &gt; privacy.</p>
 <h2>The short version</h2>
-<p>this app collects nothing. there is no account, no analytics, no advertising and no server of ours. what it shows comes from your own server and goes nowhere else.</p>
+<p>we collect nothing: no account with us, no analytics, no advertising and no server of ours. the app talks to your own services, and to others only when needed: the picture address your service gives for a poster (usually at The Movie Database or TheTVDB), Plex if you sign in with it, and Apple for purchases.</p>
 <h2>What stays on this phone</h2>
-<p>the addresses, keys and passwords of your services are kept in the iOS keychain, readable only by this app and its widgets on this phone. speed history and your choices are kept in the app's own storage.</p>
-<h2>Who the phone talks to</h2>
-<p>your own services, at the addresses you typed. Plex's website, only if you choose to sign in with Plex, to get a key for your server. The Movie Database's or TheTVDB's picture server, when a search result or a request shows a poster. Apple, for purchases.</p>
+<p>the addresses, keys and passwords of your services are kept in the iOS keychain, readable only by this app and its widgets on this phone. each goes only to the service it belongs to; the one exception is under "sign in with plex". speed history, the last numbers and titles it saw, and your choices are kept in the app's own storage, which your iPhone's own backup can include.</p>
+<h2>Your own services</h2>
+<p>they are asked at the addresses you typed, scanned or picked. each gets its own key, your commands and the words you search for. to find a film or a show, your Seerr, Sonarr or Radarr looks on the internet itself.</p>
+<h2>Poster pictures</h2>
+<p>when a search result or a request shows a poster, the phone loads that picture from the address your own service gives. usually that is The Movie Database (image.tmdb.org) or TheTVDB (artworks.thetvdb.com); a service can also name another. whoever runs that address sees which picture it is, your IP address and the app's name, as with any picture on the web, but gets no key, no name and no search words.</p>
+<h2>Sign in with plex</h2>
+<p>only if you tap it. Plex (plex.tv) sees what you type on its own page, the app's name, a random number made for this phone, that it is iOS, and your IP address. it gives the app a key. the app sends that key back to plex.tv once, to get the list of your servers, and keeps the key for the one you choose. your password never reaches this app. a key you paste yourself is never sent to plex.tv.</p>
+<h2>Apple</h2>
+<p>handles purchases. the app learns the price and whether plus is yours, nothing about you or your card.</p>
 <h2>The camera and your network</h2>
 <p>the camera is used only to scan a pairing code, and pictures are never kept. local network access is used only to reach your services at home, and to look for them when you ask.</p>
 <h2>Notifications</h2>
 <p>made on this phone by the app itself. nothing is sent through a server of ours.</p>
 <h2>Deleting everything</h2>
-<p>remove a service and its key is gone. to erase the lot, use "forget my services" in settings before deleting the app: iOS can keep keychain items after an app is deleted.</p>
+<p>remove a service and its key is gone. to erase the lot, use "forget my services" in settings before deleting the app: iOS can keep keychain items after an app is deleted. to end a sign-in with plex as well, remove "Media Stack Home" under authorized devices in your Plex account.</p>
 <h2>Questions</h2>
 <p><a href="mailto:pradbiswas@gmail.com">pradbiswas@gmail.com</a></p>
 </body></html>
